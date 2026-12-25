@@ -216,5 +216,3 @@ h1,h2,h3,h4,p,b,small,span,label,button,summary,li{overflow-wrap:break-word}
 @media(max-width:360px){.casa-fascia .casa-vai{font-size:18px;padding:12px 10px}}
 
 /* striscia «Suite Lab»: da bordo a bordo anche dove la pagina ha un margine */
-@media(min-width:761px){body>#alla-suite{width:auto;margin:-10px -10px 10px}}
-@media(min-width:1051px){body>#alla-suite{margin:-18px -18px 18px}}

@@ -1,6 +1,6 @@
 // Rete prima, copia salvata se manca la rete: cosi gli aggiornamenti arrivano sempre.
 const CACHE_PREFIX = 'learnlab-';
-const CACHE_NAME = 'learnlab-shell-v7';
+const CACHE_NAME = 'learnlab-shell-v8';
 const SHELL_FILES = [
   './',
   './index.html',
