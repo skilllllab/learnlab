@@ -10,6 +10,7 @@ const SHELL_FILES = [
   './refinements.js',
   './pwa.js',
   './facile.js',
+  './parla.js',
   './manifest.webmanifest',
   './icons/learnlab-192.svg',
   './icons/learnlab-512.svg',

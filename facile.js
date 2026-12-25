@@ -23,12 +23,9 @@
   const applica = () => { document.body.style.zoom = grande ? '1.2' : ''; lenti.forEach(b => { b.textContent = grande ? 'A− Testo normale' : 'A+ Testo grande'; }); };
   const lenti = crea('', () => { grande = !grande; try { localStorage.setItem(CHIAVE, grande ? '1' : '0'); } catch { } applica(); });
   if ('speechSynthesis' in window) crea('🔊 Leggi', () => {
-    if (speechSynthesis.speaking) return speechSynthesis.cancel();
+    if (speechSynthesis.speaking) return Parla.zitta();
     const zona = document.querySelector('#welcomeModal:not([hidden]) .welcome-card') || document.querySelector('.page-wrap') || document.body;
-    const voce = new SpeechSynthesisUtterance(zona.innerText.replace(/\p{Extended_Pictographic}/gu, '').slice(0, 2500));
-    voce.lang = 'it-IT';
-    voce.rate = .9;
-    speechSynthesis.speak(voce);
+    Parla.di(zona.innerText.replace(/\p{Extended_Pictographic}/gu, '').replace(/([^.!?:;,])\s*\n+/g, '$1. ').slice(0, 2500), { vel: .9 });
   });
   applica();
 })();
